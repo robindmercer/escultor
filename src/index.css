@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer components {
+
+  .titulo-h2 {
+    @apply text-3xl font-extrabold text-blue-800 flex items-center gap-2;
+  }
+
+  .imagen-h2 {
+    @apply w-7 h-7 text-blue-400;
+  }
+
+  .btn-green {
+    @apply bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg shadow flex items-center gap-2 transition-colors;
+
+  }
+
+  .btn-green-gradient {
+    @apply inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-teal-800 to-green-400 text-white rounded-lg hover:from-green-400 hover:to-teal-800 transition-all shadow-lg font-semibold text-base;
+  }
+
+  .btn-purple {
+    @apply inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-600 to-blue-500 text-white rounded-lg hover:from-blue-500 hover:to-purple-600 transition-all shadow-lg font-semibold text-base;
+  }
+
+  .btn-gray-light {
+    @apply px-6 py-2 bg-gray-200 text-gray-800 rounded-lg font-semibold hover:bg-gray-300 transition-colors shadow
+  }
+
+  .btn-gray {
+    @apply bg-gray-500 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded shadow flex items-center gap-2 transition;
+  }
+
+  .btn-red {
+    @apply bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded rounded-lg shadow flex items-center gap-2 transition;
+  }
+
+  .lucid-icons {
+    @apply inline mr-1 text-[1.7rem] align-middle;
+  }
+
+  .lucid-icons-blue:hover {
+    @apply text-blue-700;
+  }
+
+  .lucid-icons-red:hover {
+    @apply text-red-700;
+  }
+
+  .lucid-icons-mobile {
+    @apply inline mr-1 text-[0.7rem] align-middle;
+  }
+
+
+}
